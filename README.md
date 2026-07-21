@@ -1,6 +1,10 @@
 # Go Tutor - Interactive Go AI Player & Strategic Coach
 
+[![Live Demo](https://img.shields.io/badge/🎮_Play_Live_App-GitHub_Pages-amber?style=for-the-badge)](https://jsherman999.github.io/jgo_gemini_3.6_flash/)
+
 An interactive Go (Weiqi / Baduk) playing and teaching web application built with **React**, **Vite**, **Express**, **GNU Go 3.8**, and **Multi-LLM Integration**.
+
+👉 **Play live in your browser right now**: [https://jsherman999.github.io/jgo_gemini_3.6_flash/](https://jsherman999.github.io/jgo_gemini_3.6_flash/)
 
 Featuring realistic **translucent glass stones**, a warm wood-grain board renderer, real-time tactical analysis, natural English strategy explanations, and interactive **play-ahead variation previews**.
 
