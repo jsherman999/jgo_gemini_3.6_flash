@@ -1,0 +1,7 @@
+node_modules/
+dist/
+app.log
+nohup.out
+.DS_Store
+.env
+.env.local
